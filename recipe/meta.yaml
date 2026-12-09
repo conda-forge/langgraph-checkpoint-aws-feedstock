@@ -1,5 +1,5 @@
 {% set name = "langgraph-checkpoint-aws" %}
-{% set version = "1.3.0" %}
+{% set version = "1.3.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/langgraph_checkpoint_aws-{{ version }}.tar.gz
-  sha256: 839edb8343fad75e8c3492dde9ff190aea3051d6b3c65a04d6fdb34ec1d3277c
+  sha256: 529b7c820099e6b2dd741e61b00d3c436fde2e1a14f54158b347376518f78f87
 
 build:
   noarch: python
